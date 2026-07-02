@@ -167,11 +167,11 @@ export default function Hero() {
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                   exit={{ opacity: 0, y: 10, scale: 0.98 }}
                   transition={{ duration: 0.2, ease: easeOutExpo }}
-                  className="absolute left-0 mt-2 w-48 rounded-xl border border-[#1c1c1e] bg-[#0a0a0a] p-1.5 shadow-2xl z-30"
+                  className="absolute left-0 mt-2 w-max min-w-full rounded-xl border border-[#1c1c1e] bg-[#0a0a0a] p-1.5 shadow-2xl z-30"
                 >
                   <a
                     href="mailto:melihkochan00@gmail.com"
-                    className="flex items-center gap-2.5 px-3 py-2 text-sm text-[#888888] hover:text-white rounded-lg hover:bg-neutral-900/60 transition-all"
+                    className="flex items-center gap-2.5 px-3 py-2 text-sm text-[#888888] hover:text-white rounded-lg hover:bg-neutral-900/60 transition-all whitespace-nowrap"
                   >
                     <Mail className="size-4" />
                     melihkochan00@gmail.com
@@ -180,7 +180,7 @@ export default function Hero() {
                     href="https://github.com/melihkochan"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2.5 px-3 py-2 text-sm text-[#888888] hover:text-white rounded-lg hover:bg-neutral-900/60 transition-all"
+                    className="flex items-center gap-2.5 px-3 py-2 text-sm text-[#888888] hover:text-white rounded-lg hover:bg-neutral-900/60 transition-all whitespace-nowrap"
                   >
                     <GithubIcon className="size-4" />
                     GitHub
@@ -189,7 +189,7 @@ export default function Hero() {
                     href="https://x.com/melihkochan1"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2.5 px-3 py-2 text-sm text-[#888888] hover:text-white rounded-lg hover:bg-neutral-900/60 transition-all"
+                    className="flex items-center gap-2.5 px-3 py-2 text-sm text-[#888888] hover:text-white rounded-lg hover:bg-neutral-900/60 transition-all whitespace-nowrap"
                   >
                     <XIcon className="size-4" />
                     X (Twitter)
